@@ -1,0 +1,36 @@
+  body{
+      background-color: rgb(37, 33, 33);
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+
+    #contenedorApis{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .usuario{
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    button{
+      margin-bottom: 20px;
+      padding: 10px 15px;
+      cursor: pointer;
+    }
+        #contenedorUsuario{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .usuarios{
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-sizing: border-box;
+    }
