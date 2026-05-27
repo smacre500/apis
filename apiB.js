@@ -24,7 +24,7 @@ formulario.addEventListener("submit", async (e) => {
         });
 
         if (!respuesta.ok) {
-            throw new error("error en la petición"); 
+            throw new error("error en la peticion"); 
         }
 
         const datos = await respuesta.json(); 
@@ -67,7 +67,7 @@ async function obtenerUsuarios() {
                 <div class="usuario">
                     <h3>${usuario.name}</h3>
                     <p>Email: ${usuario.email}</p>
-                    <p>Compañía: ${usuario.company.name}</p>
+                    <p>Compañia: ${usuario.company.name}</p>
                 </div>
             `;
         });
